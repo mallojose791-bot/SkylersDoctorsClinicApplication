@@ -1,0 +1,626 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		9BBED0CF2FA7C4C30076E4EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BBED0B02FA7C4C30076E4EC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9BBED0B72FA7C4C30076E4EC;
+			remoteInfo = SkylersDoctorsClinicApplication;
+		};
+		9BBED0D92FA7C4C30076E4EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BBED0B02FA7C4C30076E4EC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9BBED0B72FA7C4C30076E4EC;
+			remoteInfo = SkylersDoctorsClinicApplication;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9BBED0B82FA7C4C30076E4EC /* SkylersDoctorsClinicApplication.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkylersDoctorsClinicApplication.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BBED0CE2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkylersDoctorsClinicApplicationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BBED0D82FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkylersDoctorsClinicApplicationUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9B6DC76E2FA7C95A00C68E61 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplication" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9BBED0B72FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */;
+		};
+		9BD3C5A12FA7CF25002DF188 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplicationTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Base.lproj/View/AlarmSetupViewController .swift",
+				Base.lproj/View/AppointmentCardView.swift,
+				Base.lproj/View/CalendarDayCell.swift,
+				Base.lproj/View/EditProfileViewController.swift,
+				Base.lproj/View/HistoryViewController.swift,
+				Base.lproj/View/HomeScreenViewController.swift,
+				Base.lproj/View/LoginViewController.swift,
+				Base.lproj/View/ProfileViewController.swift,
+				Base.lproj/View/ScheduleViewController.swift,
+				Base.lproj/View/SignUpViewController.swift,
+				Base.lproj/View/ViewController.swift,
+				Base.lproj/View/YourAllSetViewController.swift,
+			);
+			target = 9BBED0CD2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */;
+		};
+		9BD3C5A22FA7CF25002DF188 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplicationUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Base.lproj/View/AlarmSetupViewController .swift",
+				Base.lproj/View/AppointmentCardView.swift,
+				Base.lproj/View/CalendarDayCell.swift,
+				Base.lproj/View/EditProfileViewController.swift,
+				Base.lproj/View/HistoryViewController.swift,
+				Base.lproj/View/HomeScreenViewController.swift,
+				Base.lproj/View/LoginViewController.swift,
+				Base.lproj/View/ProfileViewController.swift,
+				Base.lproj/View/ScheduleViewController.swift,
+				Base.lproj/View/SignUpViewController.swift,
+				Base.lproj/View/ViewController.swift,
+				Base.lproj/View/YourAllSetViewController.swift,
+			);
+			target = 9BBED0D72FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9BBED0BA2FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9B6DC76E2FA7C95A00C68E61 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplication" target */,
+				9BD3C5A12FA7CF25002DF188 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplicationTests" target */,
+				9BD3C5A22FA7CF25002DF188 /* Exceptions for "SkylersDoctorsClinicApplication" folder in "SkylersDoctorsClinicApplicationUITests" target */,
+			);
+			path = SkylersDoctorsClinicApplication;
+			sourceTree = "<group>";
+		};
+		9BBED0D12FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SkylersDoctorsClinicApplicationTests;
+			sourceTree = "<group>";
+		};
+		9BBED0DB2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SkylersDoctorsClinicApplicationUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9BBED0B52FA7C4C30076E4EC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0CB2FA7C4C30076E4EC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0D52FA7C4C30076E4EC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9BBED0AF2FA7C4C30076E4EC = {
+			isa = PBXGroup;
+			children = (
+				9BBED0BA2FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */,
+				9BBED0D12FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */,
+				9BBED0DB2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */,
+				9BBED0B92FA7C4C30076E4EC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9BBED0B92FA7C4C30076E4EC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9BBED0B82FA7C4C30076E4EC /* SkylersDoctorsClinicApplication.app */,
+				9BBED0CE2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests.xctest */,
+				9BBED0D82FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9BBED0B72FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BBED0E12FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplication" */;
+			buildPhases = (
+				9BBED0B42FA7C4C30076E4EC /* Sources */,
+				9BBED0B52FA7C4C30076E4EC /* Frameworks */,
+				9BBED0B62FA7C4C30076E4EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9BBED0BA2FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */,
+			);
+			name = SkylersDoctorsClinicApplication;
+			packageProductDependencies = (
+			);
+			productName = SkylersDoctorsClinicApplication;
+			productReference = 9BBED0B82FA7C4C30076E4EC /* SkylersDoctorsClinicApplication.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9BBED0CD2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BBED0E62FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplicationTests" */;
+			buildPhases = (
+				9BBED0CA2FA7C4C30076E4EC /* Sources */,
+				9BBED0CB2FA7C4C30076E4EC /* Frameworks */,
+				9BBED0CC2FA7C4C30076E4EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9BBED0D02FA7C4C30076E4EC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9BBED0D12FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */,
+			);
+			name = SkylersDoctorsClinicApplicationTests;
+			packageProductDependencies = (
+			);
+			productName = SkylersDoctorsClinicApplicationTests;
+			productReference = 9BBED0CE2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9BBED0D72FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BBED0E92FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplicationUITests" */;
+			buildPhases = (
+				9BBED0D42FA7C4C30076E4EC /* Sources */,
+				9BBED0D52FA7C4C30076E4EC /* Frameworks */,
+				9BBED0D62FA7C4C30076E4EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9BBED0DA2FA7C4C30076E4EC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9BBED0DB2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */,
+			);
+			name = SkylersDoctorsClinicApplicationUITests;
+			packageProductDependencies = (
+			);
+			productName = SkylersDoctorsClinicApplicationUITests;
+			productReference = 9BBED0D82FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BBED0B02FA7C4C30076E4EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					9BBED0B72FA7C4C30076E4EC = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					9BBED0CD2FA7C4C30076E4EC = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 9BBED0B72FA7C4C30076E4EC;
+					};
+					9BBED0D72FA7C4C30076E4EC = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 9BBED0B72FA7C4C30076E4EC;
+					};
+				};
+			};
+			buildConfigurationList = 9BBED0B32FA7C4C30076E4EC /* Build configuration list for PBXProject "SkylersDoctorsClinicApplication" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9BBED0AF2FA7C4C30076E4EC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9BBED0B92FA7C4C30076E4EC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9BBED0B72FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */,
+				9BBED0CD2FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationTests */,
+				9BBED0D72FA7C4C30076E4EC /* SkylersDoctorsClinicApplicationUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9BBED0B62FA7C4C30076E4EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0CC2FA7C4C30076E4EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0D62FA7C4C30076E4EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9BBED0B42FA7C4C30076E4EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0CA2FA7C4C30076E4EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BBED0D42FA7C4C30076E4EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9BBED0D02FA7C4C30076E4EC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9BBED0B72FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */;
+			targetProxy = 9BBED0CF2FA7C4C30076E4EC /* PBXContainerItemProxy */;
+		};
+		9BBED0DA2FA7C4C30076E4EC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9BBED0B72FA7C4C30076E4EC /* SkylersDoctorsClinicApplication */;
+			targetProxy = 9BBED0D92FA7C4C30076E4EC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9BBED0E22FA7C4C30076E4EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkylersDoctorsClinicApplication/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9BBED0E32FA7C4C30076E4EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkylersDoctorsClinicApplication/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9BBED0E42FA7C4C30076E4EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9BBED0E52FA7C4C30076E4EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9BBED0E72FA7C4C30076E4EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplicationTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkylersDoctorsClinicApplication.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SkylersDoctorsClinicApplication";
+			};
+			name = Debug;
+		};
+		9BBED0E82FA7C4C30076E4EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplicationTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkylersDoctorsClinicApplication.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SkylersDoctorsClinicApplication";
+			};
+			name = Release;
+		};
+		9BBED0EA2FA7C4C30076E4EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplicationUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SkylersDoctorsClinicApplication;
+			};
+			name = Debug;
+		};
+		9BBED0EB2FA7C4C30076E4EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orgmallo.SkylersDoctorsClinicApplicationUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SkylersDoctorsClinicApplication;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9BBED0B32FA7C4C30076E4EC /* Build configuration list for PBXProject "SkylersDoctorsClinicApplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BBED0E42FA7C4C30076E4EC /* Debug */,
+				9BBED0E52FA7C4C30076E4EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BBED0E12FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BBED0E22FA7C4C30076E4EC /* Debug */,
+				9BBED0E32FA7C4C30076E4EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BBED0E62FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplicationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BBED0E72FA7C4C30076E4EC /* Debug */,
+				9BBED0E82FA7C4C30076E4EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BBED0E92FA7C4C30076E4EC /* Build configuration list for PBXNativeTarget "SkylersDoctorsClinicApplicationUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BBED0EA2FA7C4C30076E4EC /* Debug */,
+				9BBED0EB2FA7C4C30076E4EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9BBED0B02FA7C4C30076E4EC /* Project object */;
+}
